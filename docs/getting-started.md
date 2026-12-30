@@ -16,7 +16,7 @@ Go 1.21 or newer. There are no other dependencies.
 
 1. Sign up at [freetheai.org](https://freetheai.org).
 2. Open [API keys](https://freetheai.org/dashboard/api-keys) and create a key. It starts with `ftai_` and is shown once, so copy all of it.
-3. Add funds to your wallet (from $5, crypto or card) and follow a provider at [freetheai.org/providers](https://freetheai.org/providers). Each request bills the tokens it used at the listed price.
+3. Add funds to your wallet (from $5, crypto or card). Each request bills the tokens it used at the listed price.
 
 === "macOS / Linux"
 

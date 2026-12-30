@@ -27,7 +27,7 @@ go get github.com/Free-The-Ai/freetheai-go@latest
 
 ## Quickstart
 
-Create a key at [freetheai.org](https://freetheai.org/dashboard/api-keys), add funds and follow a provider at [freetheai.org/providers](https://freetheai.org/providers), and set `FREETHEAI_API_KEY`.
+Create a key at [freetheai.org](https://freetheai.org/dashboard/api-keys), add funds, and set `FREETHEAI_API_KEY`.
 
 ```go
 package main
